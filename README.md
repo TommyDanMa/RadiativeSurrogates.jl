@@ -163,33 +163,6 @@ captions), and drops one of its claims explicitly: with a radiation BC there is 
 "exact BC by construction", so QoI fidelity (radiated power, peak temperature) takes
 that role.
 
-## Contributions, assistance, and investigation status
-
-A conversation about the heat-dissipation challenge of orbital data centres
-inspired Tommy to propose a simplified radiative model and select the tools and
-general technical direction. His father contributed software-development expertise
-and coordinated much of the implementation using Claude Code. Tommy studied the
-mathematical formulation, source code, numerical methods and results. In his
-investigation of console results, he asked Claude to suggest causes and implement
-changes, including investigations of the number of modes and learned mapping,
-and reviewed those changes with his father. This does not claim that he independently implemented
-the initial software or designed and executed every recorded experiment.
-Chris Rackauckas reviewed and discussed the project with Tommy and suggested further
-directions; he was not a formal research supervisor, coauthor or institutional sponsor.
-An existing editorial checklist (`notes/claims-checklist.md`) credits GPT-5.6 for prose review.
-External methods and software are referenced in `paper/paper.bib`, the report, and
-`Project.toml`. Codex assisted with November 2026 factual documentation corrections.
-
-The completed recorded studies through script 30 include the comparison of learned
-transient coefficients with reduced physical dynamics. At the tested settings,
-adding modes alone does not remove the prediction error; the exact-Galerkin comparison
-helps separate representation error from coefficient/dynamics prediction error.
-This is a conclusion about these experiments, not a theorem about all surrogates.
-Scripts 31–33 explore operator inference and latent dynamics; their presence does
-not establish a completed, validated latent-ODE result. These investigations remain
-unfinished. `paper/paper.md` is an unsubmitted draft with unresolved author metadata,
-not a publication or a reliable statement of sole software authorship; use this
-contribution disclosure when describing the project.
 
 ## Demonstration prerequisites
 
